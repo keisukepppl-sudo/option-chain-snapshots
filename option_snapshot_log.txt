@@ -990,3 +990,11 @@
 [2026-12-03 21:04:47] MU: saved 3338 rows, spot=761.10, file=option_chain_snapshots/MU/MU_2026-12-03.csv
 [2026-12-03 21:04:48] DRAM: saved 1052 rows, spot=44.43, file=option_chain_snapshots/DRAM/DRAM_2026-12-03.csv
 [2026-12-03 21:04:48] === snapshot finished ===
+[2026-12-04 10:44:25] === snapshot started ===
+[2026-12-04 10:44:27] QQQ: saved 1911 rows, spot=672.16, file=option_chain_snapshots/QQQ/QQQ_2026-12-04.csv
+[2026-12-04 10:44:28] SPY: saved 1738 rows, spot=739.18, file=option_chain_snapshots/SPY/SPY_2026-12-04.csv
+[2026-12-04 10:44:30] SOXX: saved 1659 rows, spot=147.30, file=option_chain_snapshots/SOXX/SOXX_2026-12-04.csv
+[2026-12-04 10:44:31] SMH: saved 1295 rows, spot=469.17, file=option_chain_snapshots/SMH/SMH_2026-12-04.csv
+[2026-12-04 10:44:33] MU: saved 2102 rows, spot=761.10, file=option_chain_snapshots/MU/MU_2026-12-04.csv
+[2026-12-04 10:44:34] DRAM: saved 587 rows, spot=44.57, file=option_chain_snapshots/DRAM/DRAM_2026-12-04.csv
+[2026-12-04 10:44:34] === snapshot finished ===
