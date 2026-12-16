@@ -1,0 +1,7 @@
+date,ticker,spot,snapshot_file,prev_file,net_gex,gex_regime,gamma_flip_approx,call_gex_wall,put_gex_wall,call_oi_wall,put_oi_wall
+2026-12-16,SPY,697.4299926757812,option_chain_snapshots/SPY/SPY_2026-12-16.csv,option_chain_snapshots/SPY/SPY_2026-12-15.csv,4797579658.23321,POSITIVE_GEX,195.0,700.0,600.0,775.0,650.0
+2026-12-16,QQQ,631.7999877929688,option_chain_snapshots/QQQ/QQQ_2026-12-16.csv,option_chain_snapshots/QQQ/QQQ_2026-12-15.csv,1549787555.1167169,POSITIVE_GEX,245.0,635.0,550.0,680.0,550.0
+2026-12-16,SOXX,129.36000061035156,option_chain_snapshots/SOXX/SOXX_2026-12-16.csv,option_chain_snapshots/SOXX/SOXX_2026-12-15.csv,130004126.6482468,POSITIVE_GEX,130.0,130.0,230.0,145.0,110.0
+2026-12-16,SMH,414.8800048828125,option_chain_snapshots/SMH/SMH_2026-12-16.csv,option_chain_snapshots/SMH/SMH_2026-12-15.csv,53452594.55971345,POSITIVE_GEX,415.0,415.0,360.0,500.0,320.0
+2026-12-16,MU,739.6500244140625,option_chain_snapshots/MU/MU_2026-12-16.csv,option_chain_snapshots/MU/MU_2026-12-15.csv,-1154309416.145878,NEGATIVE_GEX,35.0,850.0,740.0,900.0,420.0
+2026-12-16,DRAM,39.38999938964844,option_chain_snapshots/DRAM/DRAM_2026-12-16.csv,option_chain_snapshots/DRAM/DRAM_2026-12-15.csv,33231000.45984856,POSITIVE_GEX,39.0,40.0,30.0,60.0,30.0
