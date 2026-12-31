@@ -1142,3 +1142,11 @@
 [2026-12-30 02:02:16] MU: ERROR No options expiries for MU
 [2026-12-30 02:02:16] DRAM: ERROR No options expiries for DRAM
 [2026-12-30 02:02:16] === snapshot finished ===
+[2026-12-31 01:49:43] === snapshot started ===
+[2026-12-31 01:49:45] QQQ: saved 2624 rows, spot=674.72, file=option_chain_snapshots/QQQ/QQQ_2026-12-31.csv
+[2026-12-31 01:49:47] SPY: saved 2891 rows, spot=736.27, file=option_chain_snapshots/SPY/SPY_2026-12-31.csv
+[2026-12-31 01:49:49] SOXX: saved 2009 rows, spot=139.97, file=option_chain_snapshots/SOXX/SOXX_2026-12-31.csv
+[2026-12-31 01:49:50] SMH: saved 1782 rows, spot=444.03, file=option_chain_snapshots/SMH/SMH_2026-12-31.csv
+[2026-12-31 01:49:52] MU: saved 2665 rows, spot=712.35, file=option_chain_snapshots/MU/MU_2026-12-31.csv
+[2026-12-31 01:49:53] DRAM: saved 894 rows, spot=38.97, file=option_chain_snapshots/DRAM/DRAM_2026-12-31.csv
+[2026-12-31 01:49:53] === snapshot finished ===
